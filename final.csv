@@ -1,101 +1,101 @@
 Name,Market Cap,Price
-Apple,5 040,346.85
-NVIDIA,3 635,150.57
-Alphabet (Google),3 537,287.74
-Microsoft,3 468,467.11
-Amazon,2 798,258.78
-TSMC,1 950,376.05
-SpaceX,1 884,138.74
-Saudi Aramco,1 739,7.19
-Tesla,1 678,424.76
-Broadcom,1 642,344.08
-Meta Platforms (Facebook),1 604,627.51
-Eli Lilly,1 238,1390.0
-Berkshire Hathaway,1 220,574.46
-Walmart,998.04,126.04
-Samsung,991.94,152.33
-Micron Technology,863.79,761.1
-JPMorgan Chase,852.21,320.91
-AMD,811.69,490.43
-Visa,802.90,430.33
-SK Hynix,714.50,1013.0
-Exxon Mobil,658.26,161.37
-Johnson & Johnson,636.44,264.38
-Mastercard,580.92,666.83
-ASML,527.33,1368.0
-AbbVie,504.83,285.6
-Costco,485.34,1095.0
-China Construction Bank,476.29,1.82
-Palantir,437.97,181.77
-Cisco,429.96,109.06
-CXMT,416.28,5.88
-Chevron,414.30,212.33
-Coca-Cola,408.03,94.85
-Procter & Gamble,405.95,175.15
-Agricultural Bank of China,401.48,1.15
-Roche,393.80,494.26
-Tencent,390.04,43.18
-Palo Alto Networks,379.22,461.91
+Apple,5 026,345.87
+Alphabet (Google),3 463,281.75
+NVIDIA,3 351,138.81
+Microsoft,3 341,450.0
+Amazon,2 752,254.52
+TSMC,1 858,358.41
+SpaceX,1 792,132.01
+Saudi Aramco,1 738,7.19
+Tesla,1 623,410.65
+Meta Platforms (Facebook),1 599,625.7
+Broadcom,1 514,317.18
+Eli Lilly,1 268,1424.0
+Berkshire Hathaway,1 236,581.95
+Walmart,1 003.00,126.76
+Samsung,933.04,143.28
+JPMorgan Chase,844.08,317.85
+Micron Technology,825.18,727.08
+Visa,804.10,430.97
+AMD,746.66,451.14
+SK Hynix,670.55,950.91
+Exxon Mobil,662.05,162.3
+Johnson & Johnson,645.85,268.29
+Mastercard,581.99,668.06
+AbbVie,511.81,289.55
+ASML,510.04,1323.0
+China Construction Bank,490.98,1.88
+Costco,489.67,1105.0
+Cisco,431.54,109.46
+Palantir,428.69,177.92
+CXMT,418.19,5.91
+Chevron,414.27,212.31
+Coca-Cola,411.77,95.72
+Agricultural Bank of China,408.10,1.17
+Procter & Gamble,407.65,175.88
+Roche,394.22,494.78
+Tencent,386.25,42.76
+Palo Alto Networks,383.08,466.61
 Ørsted,360.68,18.57
-Home Depot,354.10,354.87
-ICBC,353.50,0.99
-Merck,351.91,142.75
-General Electric,350.86,339.54
-Bank of China,348.79,1.08
-Oracle,335.74,107.69
-Intel,335.16,63.06
-Bank of America,327.69,47.49
-UnitedHealth,325.22,362.97
+Merck,356.37,144.56
+Home Depot,356.02,356.79
+ICBC,353.71,0.99
+Bank of China,353.45,1.1
+General Electric,348.05,336.82
+UnitedHealth,324.50,362.16
+Bank of America,322.92,46.8
 Roche,321.87,404.56
 Inditex,320.17,25.82
-Philip Morris,293.10,188.05
-Novartis,291.09,154.13
-AstraZeneca,288.89,186.27
-HSBC,286.11,83.76
-CrowdStrike,279.93,271.62
-Kweichow Moutai,279.09,223.27
-Raytheon Technologies,277.29,205.49
-Shell,274.95,97.73
-Applied Materials,273.06,344.08
-Caterpillar,272.77,596.11
-Morgan Stanley,271.54,173.73
-Texas Instruments,269.22,294.63
-L'Oréal,263.82,494.7
-Nestlé,263.53,102.46
-Lam Research,263.50,210.94
-IBM,259.59,274.67
-Royal Bank Of Canada,259.58,187.5
-Amgen,258.29,477.52
-Thermo Fisher Scientific,257.32,694.51
-Arista Networks,254.13,201.15
-Toyota,248.92,212.1
-Netflix,245.47,59.78
-Wells Fargo,243.32,81.06
-Goldman Sachs,243.02,842.57
-Linde,242.46,528.14
+Intel,310.98,58.51
+Oracle,304.03,97.52
+Philip Morris,297.11,190.62
+Novartis,295.39,156.41
+AstraZeneca,293.32,189.13
+Kweichow Moutai,284.21,227.36
+HSBC,283.40,82.98
+Raytheon Technologies,278.33,206.26
+CrowdStrike,275.48,267.31
+Shell,275.25,97.87
+Caterpillar,268.35,586.44
+L'Oréal,267.98,502.49
+Nestlé,266.79,103.72
+Morgan Stanley,265.56,169.9
+Amgen,262.53,485.35
+Thermo Fisher Scientific,261.55,705.92
+Royal Bank Of Canada,260.73,189.5
+Texas Instruments,257.85,282.19
+IBM,255.75,270.61
+Applied Materials,255.22,321.6
+Toyota,254.93,217.22
+Arista Networks,247.69,196.05
+Lam Research,245.46,196.5
+Linde,242.81,528.92
 International Holding Company,242.23,11043.0
-Dell,239.18,376.18
-SAP,233.38,202.2
-Mitsubishi UFJ Financial,230.91,20.54
-PetroChina,226.85,1.24
-GE Vernova,222.69,841.39
-Siemens,222.64,291.33
-Walt Disney,221.95,129.95
-Alibaba,217.08,87.26
-China Mobile,214.23,9.88
-Gilead Sciences,213.09,171.8
-LVMH,211.71,431.51
-American Express,209.92,313.06
-Amphenol,202.67,82.08
-Inditex,201.08,64.55
-KLA,201.03,154.29
-McDonald,198.32,281.0
-Verizon,196.57,47.43
-Citigroup,194.68,117.62
-Reliance Industries,194.62,14.38
-Commonwealth Bank,193.84,115.93
-MediaTek,193.69,121.28
-BHP Group,192.69,75.82
-Arm Holdings,192.20,179.63
-TotalEnergies,191.32,87.44
-Pepsico,190.11,139.51
+Wells Fargo,241.91,80.59
+Netflix,238.08,57.98
+Goldman Sachs,236.37,819.5
+SAP,235.98,204.46
+Mitsubishi UFJ Financial,229.90,20.45
+Dell,225.82,355.17
+PetroChina,223.22,1.22
+Walt Disney,222.09,130.03
+Siemens,221.68,290.08
+Gilead Sciences,216.96,174.92
+China Mobile,213.26,9.84
+Alibaba,212.40,85.38
+LVMH,210.79,429.65
+GE Vernova,207.81,785.17
+American Express,207.22,309.04
+Inditex,201.30,64.62
+McDonald,200.89,284.64
+Verizon,200.80,48.45
+Amphenol,195.88,79.33
+Reliance Industries,195.30,14.43
+Commonwealth Bank,194.56,116.36
+BHP Group,193.55,76.16
+Citigroup,192.98,116.59
+TotalEnergies,191.28,87.42
+KLA,189.77,145.65
+Allianz,189.38,506.39
+Pepsico,188.28,138.17
+Welltower,186.41,254.11
