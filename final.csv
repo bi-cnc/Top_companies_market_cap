@@ -13,35 +13,35 @@ Tesla,1 555,393.52
 Berkshire Hathaway,1 248,587.84
 Eli Lilly,1 202,1349.0
 Walmart,987.51,124.71
-Samsung,897.22,137.78
+Samsung,893.27,137.18
 Micron Technology,859.51,760.19
 Visa,834.10,447.41
 JPMorgan Chase,827.22,311.5
 AMD,796.25,481.1
 Exxon Mobil,653.32,160.16
-SK Hynix,623.05,883.54
 Johnson & Johnson,620.50,257.76
+SK Hynix,620.30,879.65
 Mastercard,597.18,685.49
 Cisco,525.25,133.23
 ASML,518.20,1344.0
 AbbVie,517.23,292.62
 Palantir,501.56,208.16
 Costco,466.76,1051.0
-China Construction Bank,455,1.74
-Tencent,414.70,45.91
+China Construction Bank,459.18,1.76
+Tencent,413.98,45.83
 Palo Alto Networks,411.27,500.95
 Chevron,409.23,209.73
 Procter & Gamble,409.06,176.49
 Coca-Cola,404.67,94.07
-CXMT,397.22,5.61
-Agricultural Bank of China,394.64,1.13
-Roche,386.91,485.6
+Agricultural Bank of China,402.88,1.15
+CXMT,392.53,5.54
+Roche,387.32,486.12
 Oracle,376.85,120.04
 General Electric,372.13,360.12
-ICBC,364.23,1.02
+ICBC,364.25,1.02
 Ørsted,360.68,18.57
 Merck,342.32,138.86
-Bank of China,332.39,1.03
+Bank of China,337.12,1.05
 Home Depot,331.68,332.4
 Bank of America,327.41,47.45
 Roche,321.87,404.56
@@ -51,7 +51,7 @@ Intel,303.32,57.07
 Arista Networks,296.31,234.54
 Novartis,288.10,152.55
 Philip Morris,287.36,184.37
-Kweichow Moutai,285.80,228.63
+Kweichow Moutai,286.58,229.26
 Raytheon Technologies,285.24,211.38
 AstraZeneca,276.79,178.47
 Shell,274.64,98.05
@@ -63,9 +63,9 @@ Texas Instruments,268.36,293.69
 HSBC,267.64,78.41
 CrowdStrike,267.58,259.64
 Morgan Stanley,263.62,168.66
-L'Oréal,260.51,488.48
+L'Oréal,260.59,488.64
 Toyota,259.80,221.43
-Nestlé,259.03,100.71
+Nestlé,259.31,100.81
 Amgen,257.71,476.44
 Royal Bank Of Canada,252.13,183.25
 Wells Fargo,239.66,79.84
@@ -76,10 +76,10 @@ Linde,233.32,508.25
 Walt Disney,232.75,136.27
 Shopify,231.56,179.99
 Dell,230.52,369.71
-PetroChina,228.48,1.25
+PetroChina,228.50,1.25
 Lam Research,223.66,179.05
-China Mobile,219.35,10.1
-Siemens,215.75,282.33
+China Mobile,219.36,10.11
+Siemens,215.82,282.42
 GE Vernova,215.37,813.74
 Mitsubishi UFJ Financial,214.05,19.04
 Verizon,212.57,51.29
@@ -87,15 +87,15 @@ Alibaba,212.33,85.29
 American Express,205.63,306.66
 Gilead Sciences,202.58,163.33
 McDonald,202.58,287.03
-Inditex,199.21,63.95
+Inditex,199.27,63.97
 Arm Holdings,197.72,184.79
-LVMH,196.14,399.79
+LVMH,196.21,399.91
 Welltower,195.73,266.81
 Amphenol,193.76,78.47
 BHP Group,193.76,76.24
 Pepsico,193.41,141.93
-Allianz,192.85,516.98
+Allianz,192.91,517.15
 Abbott Laboratories,187.10,108.03
 Citigroup,185.74,112.22
 TotalEnergies,185.15,84.92
-International Holding Company,184.54,84.13
+International Holding Company,185.09,84.38
